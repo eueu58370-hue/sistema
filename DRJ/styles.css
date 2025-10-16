@@ -1,0 +1,36 @@
+
+body{
+    background-color: rgb(142, 149, 212);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    font-family: monospace, sans-serif;
+}
+
+
+h1{
+    background-color: #2b2f77;
+    color: #ffffff;
+    padding: 16px 24px;
+    border-radius: 8px;
+    text-align: center;
+    width: calc(100% - 2rem);
+    max-width: 1000px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    margin: 1.5rem 0;
+}
+
+
+img {
+    display: block;
+    margin: 0.75rem auto;
+    max-width: 100%;
+    height: auto;
+}
+
+
+    img {
+    display: block;
+    margin: 0 auto;
+}
